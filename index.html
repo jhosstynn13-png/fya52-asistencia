@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fe y Alegría 52</title>
+    <link rel="icon" type="image/png" href="https://sruytehrfgrxxlzuyomh.supabase.co/storage/v1/object/public/Imagenes/logo.png" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: '#fef2f2',  // Red 50
+                100: '#fee2e2', // Red 100
+                200: '#fecaca',
+                300: '#fca5a5',
+                400: '#f87171',
+                500: '#ef4444', // Red 500
+                600: '#dc2626', // Red 600 (Main Brand)
+                700: '#b91c1c', // Red 700
+                800: '#991b1b', // Red 800
+                900: '#7f1d1d', // Red 900
+              },
+              secondary: {
+                500: '#eab308', // Gold/Yellow remains for accents
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      /* ESTILOS GLOBALES - SEPARACIÓN VISUAL */
+      
+      /* Color de texto "Blanco Grisáceo Opaco" (Interpretado como Slate-600 para legibilidad en fondo claro) */
+      body { 
+        font-family: 'Inter', sans-serif; 
+        background-color: #f3f4f6; 
+        color: #475569; /* Grisáceo opaco */
+      }
+      
+      h1, h2, h3, h4, h5, h6 {
+        color: #334155; /* Un tono ligeramente más oscuro para títulos */
+      }
+
+      /* Componentes de Asistencia (Extraídos de TeacherDashboard) */
+      .sheet-container { font-family: 'Inter', sans-serif; }
+      
+      .ptf-btn {
+        width: 26px; height: 26px;
+        border-radius: 5px;
+        border: 1px solid #e2e8f0;
+        background: white;
+        cursor: pointer;
+        display: inline-grid; place-items: center;
+        font-weight: 700; font-size: 10px;
+        color: #64748b;
+        transition: all 0.15s ease;
+      }
+      .ptf-btn:hover { background: #f8fafc; border-color: #64748b; }
+      
+      .ptf-btn.sel-p { background: #dc2626; border-color: #dc2626; color: white; transform: scale(1.1); }
+      
+      .ptf-btn.sel-t { background: #fffbeb; border-color: #f59e0b; color: #f59e0b; }
+      .ptf-btn.sel-tj { background: #fff7ed; border-color: #f97316; color: #f97316; } 
+      
+      .ptf-btn.sel-f { background: #fee2e2; border-color: #ef4444; color: #ef4444; }
+      .ptf-btn.sel-fj { background: #f3e8ff; border-color: #9333ea; color: #9333ea; } 
+
+      .student-stats {
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 16px;
+        background: white;
+        min-width: 260px; flex-shrink: 0;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        transition: transform 0.2s, box-shadow 0.2s;
+      }
+      .student-stats:hover {
+          transform: translateY(-4px);
+          box-shadow: 0 8px 12px rgba(211, 18, 31, 0.1);
+          border-color: #fee2e2;
+      }
+      
+      .attendance-checkbox {
+          width: 28px; height: 28px;
+          border-radius: 8px; border: 2px solid #e2e8f0;
+          background: white; cursor: pointer;
+          display: inline-flex; align-items: center; justify-content: center;
+          transition: all 0.2s;
+      }
+      .attendance-checkbox.checked {
+          background: #dc2626; border-color: #dc2626; color: white; transform: scale(1.05);
+      }
+      .attendance-checkbox:disabled { cursor: not-allowed; opacity: 0.6; background: #e2e8f0; }
+
+      /* Animaciones Utilitarias */
+      @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+      .animate-fade-in { animation: fadeIn 0.3s ease-in-out; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.12.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@emailjs/browser": "https://esm.sh/@emailjs/browser@3.11.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/src/index.tsx"></script>
+</body>
+</html>
